@@ -1,0 +1,3 @@
+[submodule "zveno"]
+	path = vendor/zveno
+	url = ../zveno.git

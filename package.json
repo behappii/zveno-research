@@ -1,0 +1,12 @@
+{
+  "name": "zveno-research",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.4",
+  "scripts": {
+    "check": "bun test --isolate tests/*.test.ts && bun build --target=bun --packages=external --outdir=out/check src/server.ts src/isolation.ts experiments/load.ts experiments/writes.ts scripts/trial.ts",
+    "smoke": "bash scripts/run.sh smoke",
+    "full": "bash scripts/run.sh full",
+    "verify-archive": "bash scripts/run.sh verify-archive"
+  }
+}

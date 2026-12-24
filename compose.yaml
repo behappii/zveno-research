@@ -1,0 +1,6 @@
+services:
+  runner:
+    build: .
+    image: zveno-research:local
+    network_mode: none
+    command: ["bun", "run", "check"]
