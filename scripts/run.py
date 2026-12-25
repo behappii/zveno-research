@@ -2,7 +2,7 @@
 from datetime import datetime, timezone
 from hashlib import sha256
 from pathlib import Path
-import gzip, json, os, platform, subprocess, sys
+import gzip, json, os, platform, re, subprocess, sys
 from lab import docker, isolation, trial, writes, IMAGE
 from verify import trial_summary
 
@@ -19,6 +19,52 @@ def matrix():
             for mode in modes if rep%2 else modes[::-1]:
                 yield f'load/{mode}-{n}-{rep}', n, mode, rep, 'full'
     yield 'extended',50,'current',3,'extended'
+
+def guard_login_failed(exc):
+    if not isinstance(exc,subprocess.CalledProcessError) or exc.cmd[:2]!=['docker','start']:
+        return False
+    output = exc.output or ''
+    if not isinstance(output,str) or 'foreign' in output.lower() or 'wrong marker' in output.lower():
+        return False
+    headers = [line for line in output.splitlines()
+               if re.match(r'^\s*\w*(?:Error|Exception)\s*:',line,re.IGNORECASE)]
+    return headers == ['AssertionError: site1.test/api/auth/login returned 401']
+
+def run_point(dest,log,step,n,mode,rep,kind):
+    short = kind=='smoke'
+    for attempt in (1,2):
+        log(step,'start',attempt=attempt)
+        if not short:
+            try:
+                isolation(dest/'guard')
+            except Exception as exc:
+                retryable = guard_login_failed(exc)
+                symptom = 'guard login site1 HTTP 401 before load' if retryable else 'isolation failed before load'
+                log(step,'failed',attempt=attempt,symptom=symptom,exception=type(exc).__name__)
+                if not retryable:
+                    raise
+                (dest/'guard-error.txt').write_text(symptom+'\n')
+                if attempt==2:
+                    raise
+                dest.rename(dest.with_name(dest.name+'.failed-1'))
+                continue
+        raw = dest/'ops.jsonl'
+        try:
+            trial(dest,n,mode,rep,kind)
+            trial_summary(dest,n,kind,rep)
+        except Exception as exc:
+            log(step,'failed',attempt=attempt,symptom=str(exc)[-500:],exception=type(exc).__name__)
+            if raw.exists() and ('"foreign":true' in raw.read_text() or '"error":"wrong marker"' in raw.read_text() or '"error":"foreign' in raw.read_text()):
+                raise
+            if attempt==2 or short:
+                raise
+            dest.rename(dest.with_name(dest.name+'.failed-1'))
+            continue
+        with raw.with_suffix('.jsonl.gz').open('xb') as f:
+            f.write(gzip.compress(raw.read_bytes(),mtime=0))
+        raw.unlink()
+        log(step,'complete',attempt=attempt)
+        break
 
 def main(profile, out):
     out.mkdir(parents=True)
@@ -56,28 +102,7 @@ def main(profile, out):
                           for k in ('common','split')}
     save()
     for step,n,mode,rep,kind in ([('load/current-10-1',10,'current',1,'smoke')] if short else matrix()):
-        dest = out/step
-        for attempt in (1,2):
-            log(step,'start',attempt=attempt)
-            if not short:
-                isolation(dest/'guard')
-            raw = dest/'ops.jsonl'
-            try:
-                trial(dest,n,mode,rep,kind)
-                trial_summary(dest,n,kind,rep)
-            except Exception as exc:
-                log(step,'failed',attempt=attempt,symptom=str(exc)[-500:],exception=type(exc).__name__)
-                if raw.exists() and ('"foreign":true' in raw.read_text() or '"error":"wrong marker"' in raw.read_text() or '"error":"foreign' in raw.read_text()):
-                    raise
-                if attempt==2 or short:
-                    raise
-                dest.rename(dest.with_name(dest.name+'.failed-1'))
-                continue
-            with raw.with_suffix('.jsonl.gz').open('xb') as f:
-                f.write(gzip.compress(raw.read_bytes(),mtime=0))
-            raw.unlink()
-            log(step,'complete',attempt=attempt)
-            break
+        run_point(out/step,log,step,n,mode,rep,kind)
     manifest['end']=utc()
     save()
     subprocess.run([sys.executable,'scripts/verify.py',out,'--write'],check=True)
