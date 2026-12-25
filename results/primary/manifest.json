@@ -1,0 +1,38 @@
+{
+  "profile": "full",
+  "start": "2026-12-24T23:02:32.826468+00:00",
+  "research": "5d876bbd0590e9a41c11e7a2d341e448c7a99e97",
+  "zveno": "9175cffd9d563b805c841c15108158e9f8d8dad2",
+  "seed": 961,
+  "os": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "memory": "MemTotal:       32456964 kB",
+  "disks": "disk 0\ndisk 0",
+  "resources": "29.10.2 16 33235931136 overlayfs",
+  "ticks": 100,
+  "image": "sha256:09f1da2a83b99b5bf2769888437a9389820aa277775bff1266f14b9e13483bb6",
+  "bun": "1.4.4",
+  "postgres": "17.12",
+  "mysql": "8.4.13",
+  "pool": 1,
+  "idle_seconds": {
+    "current": null,
+    "ondemand": 30
+  },
+  "network": "loopback",
+  "html_cache": false,
+  "postgres_options": "defaults + connections and disconnections log",
+  "sources": {
+    "vendor/zveno/bun.lock": "9aa02d64bd07449eddfc4c96d2b82ff75675832fbff2406989c0b665bfc34483",
+    "Dockerfile": "7b7b44373dc7df42073478ed85bbf47b35307db58eda3cbe428a44b9a87b8b49",
+    "scripts/lab.py": "ae15413e722a748965b43f9fb838afef9d0bbda831318916611391a535efc86e",
+    "experiments/db.py": "309e32afdd42d27aaad90f0348a117ba11091a507d727e00df6665f35b17bb39",
+    "experiments/load.ts": "f1cb18ef601af8cef5c49fc47e737a8017cdddb5def6ec723744633b7b80313a",
+    "docs/protocol.md": "2bfa5f3a74d2bd3e2d1022920d69a901beee9f11c1ff27fbbdb9994df04ff3b9"
+  },
+  "controls": {
+    "common": "3042c14fa94f0dedd54e9dc7d45c53c92a4954732b4506c96702b82f37169f59",
+    "split": "4f46af284484ad1635488c93937708e3e1e80dfba8ca315cf38ca1e7d6f9c51c"
+  },
+  "end": "2026-12-25T02:43:34.387656+00:00"
+}

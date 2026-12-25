@@ -1,0 +1,47 @@
+{"at": "2026-12-24T23:02:32.868125+00:00", "step": "isolation", "status": "start"}
+{"at": "2026-12-24T23:02:39.464134+00:00", "step": "db", "status": "start"}
+{"at": "2026-12-24T23:03:47.860830+00:00", "step": "common", "status": "start"}
+{"at": "2026-12-24T23:04:04.824409+00:00", "step": "split", "status": "start"}
+{"at": "2026-12-24T23:04:21.095572+00:00", "step": "load/current-1-1", "status": "start", "attempt": 1}
+{"at": "2026-12-24T23:10:03.917257+00:00", "step": "load/current-1-1", "status": "complete", "attempt": 1}
+{"at": "2026-12-24T23:10:03.917331+00:00", "step": "load/ondemand-1-1", "status": "start", "attempt": 1}
+{"at": "2026-12-24T23:15:46.203852+00:00", "step": "load/ondemand-1-1", "status": "complete", "attempt": 1}
+{"at": "2026-12-24T23:15:46.203918+00:00", "step": "load/current-10-1", "status": "start", "attempt": 1}
+{"at": "2026-12-24T23:21:33.586753+00:00", "step": "load/current-10-1", "status": "complete", "attempt": 1}
+{"at": "2026-12-24T23:21:33.586825+00:00", "step": "load/ondemand-10-1", "status": "start", "attempt": 1}
+{"at": "2026-12-25T00:57:06.908161+00:00", "step": "load/ondemand-10-1", "status": "failed", "attempt": 1, "symptom": "normal clock discontinuity", "exception": "ValueError"}
+{"at": "2026-12-25T00:57:06.915041+00:00", "step": "load/ondemand-10-1", "status": "start", "attempt": 2}
+{"at": "2026-12-25T01:02:52.597313+00:00", "step": "load/ondemand-10-1", "status": "complete", "attempt": 2}
+{"at": "2026-12-25T01:02:52.597385+00:00", "step": "load/current-50-1", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:08:46.471545+00:00", "step": "load/current-50-1", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:08:46.471617+00:00", "step": "load/ondemand-50-1", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:14:37.344762+00:00", "step": "load/ondemand-50-1", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:14:37.344830+00:00", "step": "load/ondemand-1-2", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:20:20.909983+00:00", "step": "load/ondemand-1-2", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:20:20.910060+00:00", "step": "load/current-1-2", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:20:58.567223+00:00", "step": "load/current-1-2", "status": "failed", "attempt": 1, "symptom": "guard login site1 HTTP 401 before load"}
+{"at": "2026-12-25T01:20:58.567338+00:00", "step": "load/current-1-2", "status": "start", "attempt": 2}
+{"at": "2026-12-25T01:26:44.560668+00:00", "step": "load/current-1-2", "status": "complete", "attempt": 2}
+{"at": "2026-12-25T01:26:44.560742+00:00", "step": "load/ondemand-10-2", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:32:30.247176+00:00", "step": "load/ondemand-10-2", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:32:30.247248+00:00", "step": "load/current-10-2", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:38:14.943279+00:00", "step": "load/current-10-2", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:38:14.943354+00:00", "step": "load/ondemand-50-2", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:44:06.337611+00:00", "step": "load/ondemand-50-2", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:44:06.337691+00:00", "step": "load/current-50-2", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:49:56.185700+00:00", "step": "load/current-50-2", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:49:56.185780+00:00", "step": "load/current-1-3", "status": "start", "attempt": 1}
+{"at": "2026-12-25T01:55:42.339221+00:00", "step": "load/current-1-3", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T01:55:42.339289+00:00", "step": "load/ondemand-1-3", "status": "start", "attempt": 1}
+{"at": "2026-12-25T02:01:26.473362+00:00", "step": "load/ondemand-1-3", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T02:01:26.473452+00:00", "step": "load/current-10-3", "status": "start", "attempt": 1}
+{"at": "2026-12-25T02:07:09.913077+00:00", "step": "load/current-10-3", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T02:07:09.913153+00:00", "step": "load/ondemand-10-3", "status": "start", "attempt": 1}
+{"at": "2026-12-25T02:12:57.734628+00:00", "step": "load/ondemand-10-3", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T02:12:57.734699+00:00", "step": "load/current-50-3", "status": "start", "attempt": 1}
+{"at": "2026-12-25T02:18:50.951068+00:00", "step": "load/current-50-3", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T02:18:50.951153+00:00", "step": "load/ondemand-50-3", "status": "start", "attempt": 1}
+{"at": "2026-12-25T02:24:42.216363+00:00", "step": "load/ondemand-50-3", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T02:24:42.216449+00:00", "step": "extended", "status": "start", "attempt": 1}
+{"at": "2026-12-25T02:43:34.387561+00:00", "step": "extended", "status": "complete", "attempt": 1}
+{"at": "2026-12-25T02:43:35.058897+00:00", "step": "full", "status": "complete"}
