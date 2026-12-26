@@ -41,6 +41,14 @@ bash scripts/run.sh verify-archive out/series
 
 Текущая версия стенда использует Zveno `d4d80ec`. Обе серии проведены на Zveno `9175cff` со стендом `5d876bb` для ПК и `b480fe7` для ноутбука. Исходные версии, адаптация под macOS и правила повторных запусков описаны в [инструкции](docs/reproduction.md) и [протоколе](docs/protocol.md).
 
+## Дополнительная серия с тремя конфигурациями
+
+[Результаты на ноутбуке](results/tenant-mac/README.md) сопоставляют отдельные схемы и префиксы PostgreSQL с префиксами MySQL при 2, 10 и 50 сайтах. Это отдельный опыт без CMS. См. [протокол](docs/tenant-protocol.md) и [инструкции для ПК](docs/tenant-reproduction.md).
+
+```sh
+python3 -m experiments.tenant_verify results/tenant-mac
+```
+
 ## Лицензии и цитирование
 
 © 2026 Stepan Boyarkin.

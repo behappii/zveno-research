@@ -1,0 +1,156 @@
+{
+  "start": "2026-12-26T03:25:00.088486+00:00",
+  "smoke": false,
+  "batch": 500,
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M3 Pro",
+  "docker": "29.8.2 aarch64 8 12526637056",
+  "power_start": "Now drawing from 'Battery Power'",
+  "python": "3.14.8",
+  "base": "6809b5b20dd7813b3a191df8834a474013dfbb08",
+  "sources": {
+    "experiments/db.py": "309e32afdd42d27aaad90f0348a117ba11091a507d727e00df6665f35b17bb39",
+    "experiments/tenant.py": "ae4db57f49731afcf04eef432bdd2241ef7163ab49b290173c8b768436ea6b1a",
+    "docs/tenant-protocol.md": "308ff5a55532df8495efb6a7c99501e639256a0920507a58106c7491d44ed73a"
+  },
+  "plan": [
+    [
+      1,
+      2,
+      "pg-schema"
+    ],
+    [
+      1,
+      2,
+      "pg-prefix"
+    ],
+    [
+      1,
+      2,
+      "my-prefix"
+    ],
+    [
+      1,
+      10,
+      "pg-prefix"
+    ],
+    [
+      1,
+      10,
+      "my-prefix"
+    ],
+    [
+      1,
+      10,
+      "pg-schema"
+    ],
+    [
+      1,
+      50,
+      "my-prefix"
+    ],
+    [
+      1,
+      50,
+      "pg-schema"
+    ],
+    [
+      1,
+      50,
+      "pg-prefix"
+    ],
+    [
+      2,
+      10,
+      "my-prefix"
+    ],
+    [
+      2,
+      10,
+      "pg-schema"
+    ],
+    [
+      2,
+      10,
+      "pg-prefix"
+    ],
+    [
+      2,
+      50,
+      "pg-schema"
+    ],
+    [
+      2,
+      50,
+      "pg-prefix"
+    ],
+    [
+      2,
+      50,
+      "my-prefix"
+    ],
+    [
+      2,
+      2,
+      "pg-prefix"
+    ],
+    [
+      2,
+      2,
+      "my-prefix"
+    ],
+    [
+      2,
+      2,
+      "pg-schema"
+    ],
+    [
+      3,
+      50,
+      "pg-prefix"
+    ],
+    [
+      3,
+      50,
+      "my-prefix"
+    ],
+    [
+      3,
+      50,
+      "pg-schema"
+    ],
+    [
+      3,
+      2,
+      "my-prefix"
+    ],
+    [
+      3,
+      2,
+      "pg-schema"
+    ],
+    [
+      3,
+      2,
+      "pg-prefix"
+    ],
+    [
+      3,
+      10,
+      "pg-schema"
+    ],
+    [
+      3,
+      10,
+      "pg-prefix"
+    ],
+    [
+      3,
+      10,
+      "my-prefix"
+    ]
+  ],
+  "complete": true,
+  "end": "2026-12-26T03:27:37.025589+00:00",
+  "power_end": "Now drawing from 'Battery Power'"
+}

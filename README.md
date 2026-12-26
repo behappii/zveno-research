@@ -41,6 +41,14 @@ bash scripts/run.sh verify-archive out/series
 
 New runs use Zveno `d4d80ec`. Both archives used `9175cff` with research revisions `5d876bb` (desktop) and `b480fe7` (laptop). See the [reproduction guide](docs/reproduction.md) and [protocol](docs/protocol.md) in Russian for historical checkouts, macOS adjustments and retry rules.
 
+## Three database configurations
+
+The [additional laptop study](results/tenant-mac/README.md) compares PostgreSQL schemas, PostgreSQL table prefixes and MySQL table prefixes with 2, 10 and 50 sites. It runs independently of the CMS. See the [protocol](docs/tenant-protocol.md) and [desktop instructions](docs/tenant-reproduction.md) in Russian.
+
+```sh
+python3 -m experiments.tenant_verify results/tenant-mac
+```
+
 ## Licensing and citation
 
 Copyright © 2026 Stepan Boyarkin.
