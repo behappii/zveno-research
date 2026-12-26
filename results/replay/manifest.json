@@ -1,0 +1,46 @@
+{
+  "profile": "full",
+  "start": "2026-12-25T16:13:46.414246+00:00",
+  "research": "b480fe751a5d407232c307fa1f29d2da249a4821",
+  "zveno": "9175cffd9d563b805c841c15108158e9f8d8dad2",
+  "seed": 961,
+  "os": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M3 Pro",
+  "memory": "19327352832 bytes",
+  "disks": [
+    "Device Location:           Internal",
+    "Solid State:               Yes"
+  ],
+  "platform_note": "Separate ARM64 replication on Docker Desktop for macOS",
+  "power_start": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=36569187)\t41%; discharging; 4:17 remaining present: true",
+  "docker_platform": "linux aarch64 Docker Desktop 7.0.14-linuxkit",
+  "coordinator_sha256": "c8c34d4dae3182a92a2e65fd4126395ccfef95815297923e883a81ea7f899125",
+  "resources": "29.8.2 8 12526637056 overlayfs",
+  "ticks": 100,
+  "image": "sha256:9d2fb6106ccb7cafe2df1ca91ebdb5445f685a81f768af0fb51acbae7694c284",
+  "bun": "1.4.4",
+  "postgres": "17.12",
+  "mysql": "8.4.13",
+  "pool": 1,
+  "idle_seconds": {
+    "current": null,
+    "ondemand": 30
+  },
+  "network": "loopback",
+  "html_cache": false,
+  "postgres_options": "defaults + connections and disconnections log",
+  "sources": {
+    "vendor/zveno/bun.lock": "9aa02d64bd07449eddfc4c96d2b82ff75675832fbff2406989c0b665bfc34483",
+    "Dockerfile": "7b7b44373dc7df42073478ed85bbf47b35307db58eda3cbe428a44b9a87b8b49",
+    "scripts/lab.py": "ae15413e722a748965b43f9fb838afef9d0bbda831318916611391a535efc86e",
+    "experiments/db.py": "309e32afdd42d27aaad90f0348a117ba11091a507d727e00df6665f35b17bb39",
+    "experiments/load.ts": "f1cb18ef601af8cef5c49fc47e737a8017cdddb5def6ec723744633b7b80313a",
+    "docs/protocol.md": "2bfa5f3a74d2bd3e2d1022920d69a901beee9f11c1ff27fbbdb9994df04ff3b9"
+  },
+  "controls": {
+    "common": "3042c14fa94f0dedd54e9dc7d45c53c92a4954732b4506c96702b82f37169f59",
+    "split": "4f46af284484ad1635488c93937708e3e1e80dfba8ca315cf38ca1e7d6f9c51c"
+  },
+  "power_end": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=36569187)\t83%; charging; 0:53 remaining present: true",
+  "end": "2026-12-25T18:14:41.224530+00:00"
+}

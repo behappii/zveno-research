@@ -1,0 +1,4 @@
+# Preserve archived bytes, including patch context and captured output.
+/results/** -text
+/results/**/*.md text eol=lf
+/results/replay/macos.patch -whitespace

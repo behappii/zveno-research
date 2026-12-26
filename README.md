@@ -1,42 +1,50 @@
 # zveno-research
 
-Локальный эксперимент с изоляцией данных сайтов. Ревизия zveno задана в Git по пути vendor/zveno. В этой версии нет публичного адреса. Лицензия на собственный код пока не выбрана. Условия zveno и уведомления о зависимостях находятся в vendor/zveno/LICENSE и vendor/zveno/THIRD_PARTY_NOTICES.
+English · [Русский](README.ru.md)
 
-## Версии для воспроизведения
+This benchmark tests how [Zveno](https://github.com/behappii/zveno) isolates sites, handles concurrent publishing and manages database connections. It includes a Linux desktop run and a separate Apple Silicon laptop run.
 
-Для новых запусков подмодуль `vendor/zveno` закреплён на `d4d80ec`. Основную серию и независимый повтор на ноутбуке проводили на Zveno `9175cff`. Точные ревизии стенда и CMS записаны в полях `research` и `zveno` файла `manifest.json` каждой серии.
+## Results at 50 sites
 
-Чтобы повторить замеры с исходными версиями, создайте отдельную рабочую копию из корня репозитория. Для основной серии используйте команды ниже, для повтора на ноутбуке замените `5d876bb` на `b480fe7` и выберите другой каталог.
+Closing idle connections freed all 50 application connections on both hosts. The first reads after idle took longer at the 95th percentile. Both modes peaked at 51 connections including the observer.
+
+| Host | Connection policy | Idle app connections | Regular HTTP p95 (ms) | Post-idle HTTP p95 (ms) |
+|---|---|---:|---:|---:|
+| [Ryzen 7 9700X](results/primary/summary.json) | Persistent | 50 | 2.462 | 1.636 |
+| Ryzen 7 9700X | On demand | 0 | 2.265 | 6.876 |
+| [Apple M3 Pro](results/replay/summary.json) | Persistent | 50 | 12.942 | 4.585 |
+| Apple M3 Pro | On demand | 0 | 13.602 | 11.259 |
+
+Each row shows medians across three trials at a fixed aggregate request rate within each phase. Each complete run covers 1, 10 and 50 sites, with 178,932 operations in the matrix and 27,160 in a separate extended test. Compare policies within each host. The [laptop run](results/replay/README.md) used Docker Desktop on macOS ARM64 and switched from battery to AC. The [interrupted desktop run](results/paused-desktop/) is excluded.
+
+## Verify the archived results
+
+Run from the repository root with Bash and Python 3.10+ without optimization. These checks recalculate both JSON and CSV summaries offline. No submodule or Docker installation is required.
 
 ```sh
-git worktree add --detach ../zveno-primary 5d876bb
-git -C ../zveno-primary submodule update --init
+shasum -a 256 -c results/SHA256SUMS  # Linux: sha256sum -c results/SHA256SUMS
+bash scripts/run.sh verify-archive results/primary
+bash scripts/run.sh verify-archive results/replay
 ```
 
-## Перенос на ноутбук
+## Run the benchmark
 
-Клонируйте этот репозиторий с параметром `--recurse-submodules` по SSH. Нужен доступ и к соседнему репозиторию zveno. В существующей копии выполните `git submodule update --init`. Из корня проверьте `bash scripts/run.sh verify-archive`. Это пересчёт готовых данных статьи без Docker.
-
-Незавершённая серия ПК сохранена [отдельно](results/paused-desktop/README.md). На ноутбуке начните независимый повтор с начала, следуя командам ниже со строки `git submodule status`. Выберите новый каталог для каждого запуска. Отключите автоматический сон на время измерений. Полная серия на ПК занимала около двух часов. Каталог results/replay появится после успешного повтора.
-
-## Как повторить
-
-Нужны Linux x86-64 с локальным SSD, Git, Bash, Python 3.10 или новее без оптимизации, Docker Engine с Compose и доступ к образам и реестру пакетов при первой сборке. Используйте обычного пользователя с правом запуска Docker. Оставьте свободными ресурсы узла на весь опыт. Две полные серии выполняют последовательно.
-
-Для локальной установки положите рядом два зеркала Git zveno.git и zveno-research.git. Команда разрешает локальный транспорт только для этого клонирования доверенных зеркал.
+Use a clean Linux x86-64 checkout with Git, Python 3.10+, Docker Engine and Compose v2. The first build needs registry access. Run on an idle host and use a new output directory each time.
 
 ```sh
-git -c protocol.file.allow=always clone --no-hardlinks --recurse-submodules ./zveno-research.git lab
-cd lab
-git submodule status
+git submodule update --init
 bash scripts/run.sh smoke out/check-install
 bash scripts/run.sh verify-archive out/check-install
 bash scripts/run.sh full out/series
 bash scripts/run.sh verify-archive out/series
 ```
 
-Команды запускают сценарий с хоста. Compose собирает образ с Bun 1.4.4 и зависимостями из bun.lock подмодуля. Контейнеры не получают сокет Docker или внешние порты. Каждая БД одноразовая, а контейнер приложения видит только её локальную сеть. Доступ без пароля предназначен исключительно для этого режима. Сценарий удаляет созданные им контейнеры с их анонимными томами. Образ остаётся для повторного запуска. Используйте новые каталоги внутри out. При прерывании сохраните неполную серию и проверьте оставшиеся контейнеры перед следующим запуском.
+New runs use Zveno `d4d80ec`. Both archives used `9175cff` with research revisions `5d876bb` (desktop) and `b480fe7` (laptop). See the [reproduction guide](docs/reproduction.md) and [protocol](docs/protocol.md) in Russian for historical checkouts, macOS adjustments and retry rules.
 
-## Пересчёт
+## Licensing and citation
 
-Команда `bash scripts/run.sh verify-archive results/primary` требует только Bash и Python при наличии каталога серии. Она сверяет summary.json и summary.csv с первичными записями. Файл manifest.json фиксирует версии и настройки. В attempts.jsonl приведён ход работ. Методика, порядок, единицы и ограничения описаны в [протоколе](docs/protocol.md). Отдельно проверяйте идентичность методики, полноту данных и направление различий. Численные задержки зависят от узла.
+Copyright © 2026 Stepan Boyarkin.
+
+- Original benchmark software, including [macos.patch](results/replay/macos.patch), uses the [MIT License](LICENSE).
+- Original documentation and research data are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt) where rights apply. Credit Stepan Boyarkin, link to the source and [license](https://creativecommons.org/licenses/by/4.0/) and indicate changes. See [CITATION.cff](CITATION.cff).
+- [Zveno](vendor/zveno) and excerpts of its code in the archives retain MPL-2.0. Third-party components retain their own licenses. See `vendor/zveno/LICENSE` and `vendor/zveno/THIRD_PARTY_NOTICES`.

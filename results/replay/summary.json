@@ -1,0 +1,1862 @@
+{
+  "comparison": {
+    "current-1": {
+      "idleAppConnections": 1,
+      "idleConnections": 2,
+      "migrationMs": 6.228,
+      "migrationRatio": 1.0,
+      "normalP50Us": 9967,
+      "normalP95ChangePct": 0.0,
+      "normalP95Us": 12517,
+      "peakConnections": 2,
+      "reopenP95Us": 12901
+    },
+    "current-10": {
+      "idleAppConnections": 10,
+      "idleConnections": 11,
+      "migrationMs": 60.323,
+      "migrationRatio": 9.685773924213231,
+      "normalP50Us": 10305,
+      "normalP95ChangePct": 14.795877606455221,
+      "normalP95Us": 14369,
+      "peakConnections": 11,
+      "reopenP95Us": 14495
+    },
+    "current-50": {
+      "idleAppConnections": 50,
+      "idleConnections": 51,
+      "migrationMs": 314.672,
+      "migrationRatio": 50.52536929993578,
+      "normalP50Us": 10081,
+      "normalP95ChangePct": 3.3953822800990574,
+      "normalP95Us": 12942,
+      "peakConnections": 51,
+      "reopenP95Us": 4585
+    },
+    "ondemand-1": {
+      "idleAppConnections": 0,
+      "idleConnections": 1,
+      "migrationMs": 6.192,
+      "migrationRatio": 1.0,
+      "normalP50Us": 10273,
+      "normalP95ChangePct": 0.0,
+      "normalP95Us": 13164,
+      "peakConnections": 2,
+      "reopenP95Us": 36290
+    },
+    "ondemand-10": {
+      "idleAppConnections": 0,
+      "idleConnections": 1,
+      "migrationMs": 67.214,
+      "migrationRatio": 10.854974160206718,
+      "normalP50Us": 10194,
+      "normalP95ChangePct": 3.1753266484351172,
+      "normalP95Us": 13582,
+      "peakConnections": 11,
+      "reopenP95Us": 30956
+    },
+    "ondemand-50": {
+      "idleAppConnections": 0,
+      "idleConnections": 1,
+      "migrationMs": 315.4,
+      "migrationRatio": 50.93669250645994,
+      "normalP50Us": 9732,
+      "normalP95ChangePct": 3.3272561531449307,
+      "normalP95Us": 13602,
+      "peakConnections": 51,
+      "reopenP95Us": 11259
+    }
+  },
+  "db": {
+    "my": {
+      "autoNotes": false,
+      "foreignDenials": 54,
+      "medianMs": 94.021291,
+      "migrationMs": [
+        94.33875,
+        92.398583,
+        94.021291
+      ],
+      "recoveries": 3
+    },
+    "pg": {
+      "autoNotes": true,
+      "foreignDenials": 54,
+      "medianMs": 38.319917,
+      "migrationMs": [
+        38.319917,
+        38.941792,
+        38.124083
+      ],
+      "recoveries": 3
+    }
+  },
+  "extended": {
+    "cpuTicks": 14213,
+    "errors": 0,
+    "idle1": {
+      "appConnections": 50,
+      "connections": 51
+    },
+    "idle2": {
+      "appConnections": 50,
+      "connections": 51
+    },
+    "migrationMs": 315.777,
+    "operations": 27160,
+    "peakAppConnections": 50,
+    "peakConnections": 51,
+    "peakRssKiB": 382652,
+    "phases": {
+      "first": {
+        "http": {
+          "count": 50,
+          "inWindow": 50,
+          "maxLagUs": 102,
+          "p50Us": 2619,
+          "p95Us": 3084
+        }
+      },
+      "normal": {
+        "http": {
+          "count": 18000,
+          "inWindow": 18000,
+          "maxLagUs": 91751,
+          "p50Us": 10509,
+          "p95Us": 13423
+        },
+        "ws": {
+          "count": 1800,
+          "inWindow": 1800,
+          "maxLagUs": 11775,
+          "p50Us": 531,
+          "p95Us": 1987
+        }
+      },
+      "peak": {
+        "http": {
+          "count": 6000,
+          "inWindow": 6000,
+          "maxLagUs": 5849,
+          "p50Us": 3222,
+          "p95Us": 3724
+        },
+        "ws": {
+          "count": 600,
+          "inWindow": 600,
+          "maxLagUs": 1909,
+          "p50Us": 116,
+          "p95Us": 286
+        }
+      },
+      "reopen": {
+        "http": {
+          "count": 50,
+          "inWindow": 50,
+          "maxLagUs": 13,
+          "p50Us": 1614,
+          "p95Us": 3691
+        }
+      },
+      "warm": {
+        "http": {
+          "count": 600,
+          "inWindow": 600,
+          "maxLagUs": 6139,
+          "p50Us": 11291,
+          "p95Us": 13892
+        },
+        "ws": {
+          "count": 60,
+          "inWindow": 60,
+          "maxLagUs": 5323,
+          "p50Us": 639,
+          "p95Us": 2508
+        }
+      }
+    },
+    "samples": 1104,
+    "skipped": 0,
+    "startupMs": 1554.504
+  },
+  "isolation": {
+    "foreignSessionsRejected": 2,
+    "pairs": 100,
+    "sqlDenials": 4,
+    "unknown": 421,
+    "wrongConnectionsRejected": 2
+  },
+  "load": {
+    "current-1-1": {
+      "cpuTicks": 3031,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 1,
+        "connections": 2
+      },
+      "idle2": {
+        "appConnections": 1,
+        "connections": 2
+      },
+      "migrationMs": 6.228,
+      "operations": 9902,
+      "peakAppConnections": 1,
+      "peakConnections": 2,
+      "peakRssKiB": 145044,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 84,
+            "p50Us": 14086,
+            "p95Us": 14086
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 12128,
+            "p50Us": 10043,
+            "p95Us": 13525
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 10662,
+            "p50Us": 959,
+            "p95Us": 2119
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 5328,
+            "p50Us": 3241,
+            "p95Us": 4031
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 3933,
+            "p50Us": 146,
+            "p95Us": 325
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 63,
+            "p50Us": 11066,
+            "p95Us": 11066
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 10541,
+            "p50Us": 10295,
+            "p95Us": 14571
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 10410,
+            "p50Us": 1761,
+            "p95Us": 3645
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 78.996
+    },
+    "current-1-2": {
+      "cpuTicks": 2982,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 1,
+        "connections": 2
+      },
+      "idle2": {
+        "appConnections": 1,
+        "connections": 2
+      },
+      "migrationMs": 6.171,
+      "operations": 9902,
+      "peakAppConnections": 1,
+      "peakConnections": 2,
+      "peakRssKiB": 147892,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 86,
+            "p50Us": 14242,
+            "p95Us": 14242
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 11140,
+            "p50Us": 9967,
+            "p95Us": 12244
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 10376,
+            "p50Us": 504,
+            "p95Us": 1789
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 3992,
+            "p50Us": 3260,
+            "p95Us": 4058
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 3493,
+            "p50Us": 127,
+            "p95Us": 286
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 75,
+            "p50Us": 12901,
+            "p95Us": 12901
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 10850,
+            "p50Us": 10135,
+            "p95Us": 13391
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 10200,
+            "p50Us": 597,
+            "p95Us": 3134
+          }
+        }
+      },
+      "samples": 328,
+      "skipped": 0,
+      "startupMs": 75.929
+    },
+    "current-1-3": {
+      "cpuTicks": 3206,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 1,
+        "connections": 2
+      },
+      "idle2": {
+        "appConnections": 1,
+        "connections": 2
+      },
+      "migrationMs": 8.327,
+      "operations": 9902,
+      "peakAppConnections": 1,
+      "peakConnections": 2,
+      "peakRssKiB": 145764,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 88,
+            "p50Us": 17778,
+            "p95Us": 17778
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 7906,
+            "p50Us": 9662,
+            "p95Us": 12517
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5428,
+            "p50Us": 478,
+            "p95Us": 1786
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 24289,
+            "p50Us": 3412,
+            "p95Us": 4754
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 4546,
+            "p50Us": 161,
+            "p95Us": 495
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 255,
+            "p50Us": 22863,
+            "p95Us": 22863
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 5829,
+            "p50Us": 10365,
+            "p95Us": 13376
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5776,
+            "p50Us": 557,
+            "p95Us": 1988
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 100.057
+    },
+    "current-10-1": {
+      "cpuTicks": 3438,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 10,
+        "connections": 11
+      },
+      "idle2": {
+        "appConnections": 10,
+        "connections": 11
+      },
+      "migrationMs": 60.323,
+      "operations": 9920,
+      "peakAppConnections": 10,
+      "peakConnections": 11,
+      "peakRssKiB": 196848,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 82,
+            "p50Us": 3082,
+            "p95Us": 15234
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 6334,
+            "p50Us": 10305,
+            "p95Us": 14369
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5968,
+            "p50Us": 533,
+            "p95Us": 1943
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 10685,
+            "p50Us": 3380,
+            "p95Us": 4736
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 3961,
+            "p50Us": 163,
+            "p95Us": 534
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 73,
+            "p50Us": 3968,
+            "p95Us": 15318
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 6265,
+            "p50Us": 10473,
+            "p95Us": 13744
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 6447,
+            "p50Us": 1675,
+            "p95Us": 2321
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 365.866
+    },
+    "current-10-2": {
+      "cpuTicks": 3311,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 10,
+        "connections": 11
+      },
+      "idle2": {
+        "appConnections": 10,
+        "connections": 11
+      },
+      "migrationMs": 58.653,
+      "operations": 9920,
+      "peakAppConnections": 10,
+      "peakConnections": 11,
+      "peakRssKiB": 196748,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 91,
+            "p50Us": 2901,
+            "p95Us": 14231
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 11353,
+            "p50Us": 10654,
+            "p95Us": 13352
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 10191,
+            "p50Us": 548,
+            "p95Us": 1963
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 4275,
+            "p50Us": 3219,
+            "p95Us": 3790
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 3708,
+            "p50Us": 129,
+            "p95Us": 292
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 90,
+            "p50Us": 3056,
+            "p95Us": 14495
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 7802,
+            "p50Us": 10907,
+            "p95Us": 13811
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 6116,
+            "p50Us": 644,
+            "p95Us": 2472
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 348.691
+    },
+    "current-10-3": {
+      "cpuTicks": 3223,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 10,
+        "connections": 11
+      },
+      "idle2": {
+        "appConnections": 10,
+        "connections": 11
+      },
+      "migrationMs": 60.329,
+      "operations": 9920,
+      "peakAppConnections": 10,
+      "peakConnections": 11,
+      "peakRssKiB": 197820,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 111,
+            "p50Us": 3179,
+            "p95Us": 17512
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 6171,
+            "p50Us": 9517,
+            "p95Us": 14837
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5416,
+            "p50Us": 565,
+            "p95Us": 2040
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 6913,
+            "p50Us": 3203,
+            "p95Us": 4635
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2747,
+            "p50Us": 142,
+            "p95Us": 529
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 46,
+            "p50Us": 2361,
+            "p95Us": 7199
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 5955,
+            "p50Us": 9746,
+            "p95Us": 15001
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5378,
+            "p50Us": 648,
+            "p95Us": 2438
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 435.372
+    },
+    "current-50-1": {
+      "cpuTicks": 3639,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 50,
+        "connections": 51
+      },
+      "idle2": {
+        "appConnections": 50,
+        "connections": 51
+      },
+      "migrationMs": 314.672,
+      "operations": 10000,
+      "peakAppConnections": 50,
+      "peakConnections": 51,
+      "peakRssKiB": 442564,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 101,
+            "p50Us": 2648,
+            "p95Us": 5235
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 14704,
+            "p50Us": 10081,
+            "p95Us": 13616
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5955,
+            "p50Us": 520,
+            "p95Us": 2174
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 12868,
+            "p50Us": 3241,
+            "p95Us": 4782
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2411,
+            "p50Us": 137,
+            "p95Us": 547
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 32,
+            "p50Us": 2127,
+            "p95Us": 4483
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 5705,
+            "p50Us": 10762,
+            "p95Us": 14329
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5466,
+            "p50Us": 678,
+            "p95Us": 2467
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 1577.907
+    },
+    "current-50-2": {
+      "cpuTicks": 3728,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 50,
+        "connections": 51
+      },
+      "idle2": {
+        "appConnections": 50,
+        "connections": 51
+      },
+      "migrationMs": 313.383,
+      "operations": 10000,
+      "peakAppConnections": 50,
+      "peakConnections": 51,
+      "peakRssKiB": 419656,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 123,
+            "p50Us": 2574,
+            "p95Us": 4922
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 11860,
+            "p50Us": 10284,
+            "p95Us": 12733
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5309,
+            "p50Us": 515,
+            "p95Us": 2072
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 2472,
+            "p50Us": 3442,
+            "p95Us": 5033
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2376,
+            "p50Us": 142,
+            "p95Us": 580
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 14,
+            "p50Us": 2018,
+            "p95Us": 5570
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 31405,
+            "p50Us": 10348,
+            "p95Us": 13938
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5204,
+            "p50Us": 646,
+            "p95Us": 2235
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 1555.733
+    },
+    "current-50-3": {
+      "cpuTicks": 3424,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 50,
+        "connections": 51
+      },
+      "idle2": {
+        "appConnections": 50,
+        "connections": 51
+      },
+      "migrationMs": 341.684,
+      "operations": 10000,
+      "peakAppConnections": 50,
+      "peakConnections": 51,
+      "peakRssKiB": 416460,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 90,
+            "p50Us": 2840,
+            "p95Us": 3588
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 6361,
+            "p50Us": 9732,
+            "p95Us": 12942
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5551,
+            "p50Us": 486,
+            "p95Us": 1968
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 4397,
+            "p50Us": 3159,
+            "p95Us": 4823
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2873,
+            "p50Us": 129,
+            "p95Us": 395
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 7,
+            "p50Us": 1957,
+            "p95Us": 4585
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 5302,
+            "p50Us": 9948,
+            "p95Us": 12423
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5282,
+            "p50Us": 853,
+            "p95Us": 2244
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 1786.809
+    },
+    "ondemand-1-1": {
+      "cpuTicks": 3167,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 6.491,
+      "operations": 9902,
+      "peakAppConnections": 1,
+      "peakConnections": 2,
+      "peakRssKiB": 143248,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 126,
+            "p50Us": 14291,
+            "p95Us": 14291
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 11305,
+            "p50Us": 9941,
+            "p95Us": 13164
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 10502,
+            "p50Us": 543,
+            "p95Us": 1834
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 9741,
+            "p50Us": 3268,
+            "p95Us": 4701
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 3416,
+            "p50Us": 141,
+            "p95Us": 397
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 49,
+            "p50Us": 28098,
+            "p95Us": 28098
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 11566,
+            "p50Us": 10282,
+            "p95Us": 14218
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 10188,
+            "p50Us": 566,
+            "p95Us": 2288
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 78.529
+    },
+    "ondemand-1-2": {
+      "cpuTicks": 3087,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 6.105,
+      "operations": 9902,
+      "peakAppConnections": 1,
+      "peakConnections": 2,
+      "peakRssKiB": 146428,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 84,
+            "p50Us": 14226,
+            "p95Us": 14226
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 18699,
+            "p50Us": 10273,
+            "p95Us": 12763
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5358,
+            "p50Us": 553,
+            "p95Us": 1819
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 6287,
+            "p50Us": 3243,
+            "p95Us": 3793
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 3870,
+            "p50Us": 123,
+            "p95Us": 239
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 60,
+            "p50Us": 36290,
+            "p95Us": 36290
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 6505,
+            "p50Us": 10644,
+            "p95Us": 13230
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5248,
+            "p50Us": 577,
+            "p95Us": 2679
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 78.523
+    },
+    "ondemand-1-3": {
+      "cpuTicks": 3187,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 6.192,
+      "operations": 9902,
+      "peakAppConnections": 1,
+      "peakConnections": 2,
+      "peakRssKiB": 146192,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 112,
+            "p50Us": 15085,
+            "p95Us": 15085
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 20372,
+            "p50Us": 10406,
+            "p95Us": 14325
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 13840,
+            "p50Us": 594,
+            "p95Us": 1991
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 13674,
+            "p50Us": 3109,
+            "p95Us": 4269
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 13157,
+            "p50Us": 135,
+            "p95Us": 367
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 1,
+            "inWindow": 1,
+            "maxLagUs": 91,
+            "p50Us": 44245,
+            "p95Us": 44245
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 25684,
+            "p50Us": 10475,
+            "p95Us": 14985
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5534,
+            "p50Us": 987,
+            "p95Us": 2782
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 80.083
+    },
+    "ondemand-10-1": {
+      "cpuTicks": 3381,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 67.214,
+      "operations": 9920,
+      "peakAppConnections": 10,
+      "peakConnections": 11,
+      "peakRssKiB": 194320,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 88,
+            "p50Us": 2887,
+            "p95Us": 14248
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 6663,
+            "p50Us": 10194,
+            "p95Us": 13582
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 6893,
+            "p50Us": 480,
+            "p95Us": 2043
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 7989,
+            "p50Us": 3293,
+            "p95Us": 4559
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2447,
+            "p50Us": 156,
+            "p95Us": 524
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 66,
+            "p50Us": 8506,
+            "p95Us": 30956
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 6509,
+            "p50Us": 10437,
+            "p95Us": 14170
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5965,
+            "p50Us": 525,
+            "p95Us": 2780
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 372.54
+    },
+    "ondemand-10-2": {
+      "cpuTicks": 3364,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 58.908,
+      "operations": 9920,
+      "peakAppConnections": 10,
+      "peakConnections": 11,
+      "peakRssKiB": 196568,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 82,
+            "p50Us": 2815,
+            "p95Us": 14293
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 121700,
+            "p50Us": 10347,
+            "p95Us": 12980
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 10379,
+            "p50Us": 509,
+            "p95Us": 1936
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 17114,
+            "p50Us": 3206,
+            "p95Us": 4706
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 14903,
+            "p50Us": 133,
+            "p95Us": 537
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 82,
+            "p50Us": 9068,
+            "p95Us": 37260
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 10472,
+            "p50Us": 10644,
+            "p95Us": 14314
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 10320,
+            "p50Us": 613,
+            "p95Us": 2499
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 359.391
+    },
+    "ondemand-10-3": {
+      "cpuTicks": 3143,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 71.115,
+      "operations": 9920,
+      "peakAppConnections": 10,
+      "peakConnections": 11,
+      "peakRssKiB": 191140,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 127,
+            "p50Us": 3946,
+            "p95Us": 17671
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 37431,
+            "p50Us": 9384,
+            "p95Us": 14149
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 7543,
+            "p50Us": 446,
+            "p95Us": 1690
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 23512,
+            "p50Us": 3151,
+            "p95Us": 4301
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 8223,
+            "p50Us": 122,
+            "p95Us": 248
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 10,
+            "inWindow": 10,
+            "maxLagUs": 71,
+            "p50Us": 8220,
+            "p95Us": 29087
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 7031,
+            "p50Us": 10048,
+            "p95Us": 15301
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5289,
+            "p50Us": 524,
+            "p95Us": 2709
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 406.014
+    },
+    "ondemand-50-1": {
+      "cpuTicks": 3679,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 314.252,
+      "operations": 10000,
+      "peakAppConnections": 50,
+      "peakConnections": 51,
+      "peakRssKiB": 440172,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 139,
+            "p50Us": 2510,
+            "p95Us": 3367
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 7443,
+            "p50Us": 10194,
+            "p95Us": 13602
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 6479,
+            "p50Us": 516,
+            "p95Us": 2003
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 20682,
+            "p50Us": 3285,
+            "p95Us": 5271
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2573,
+            "p50Us": 132,
+            "p95Us": 592
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 13,
+            "p50Us": 6865,
+            "p95Us": 11547
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 7003,
+            "p50Us": 10392,
+            "p95Us": 15639
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 7322,
+            "p50Us": 608,
+            "p95Us": 2260
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 1572.216
+    },
+    "ondemand-50-2": {
+      "cpuTicks": 3648,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 315.4,
+      "operations": 10000,
+      "peakAppConnections": 50,
+      "peakConnections": 51,
+      "peakRssKiB": 445312,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 84,
+            "p50Us": 2761,
+            "p95Us": 5818
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 30151,
+            "p50Us": 9625,
+            "p95Us": 13309
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5915,
+            "p50Us": 502,
+            "p95Us": 2077
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 33381,
+            "p50Us": 3408,
+            "p95Us": 5266
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 7184,
+            "p50Us": 143,
+            "p95Us": 512
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 19,
+            "p50Us": 7614,
+            "p95Us": 11257
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 5722,
+            "p50Us": 9926,
+            "p95Us": 14766
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5156,
+            "p50Us": 596,
+            "p95Us": 2416
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 1612.807
+    },
+    "ondemand-50-3": {
+      "cpuTicks": 3397,
+      "errors": 0,
+      "idle1": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "idle2": {
+        "appConnections": 0,
+        "connections": 1
+      },
+      "migrationMs": 320.762,
+      "operations": 10000,
+      "peakAppConnections": 50,
+      "peakConnections": 51,
+      "peakRssKiB": 377640,
+      "phases": {
+        "first": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 111,
+            "p50Us": 2743,
+            "p95Us": 3544
+          }
+        },
+        "normal": {
+          "http": {
+            "count": 2400,
+            "inWindow": 2400,
+            "maxLagUs": 21282,
+            "p50Us": 9732,
+            "p95Us": 14001
+          },
+          "ws": {
+            "count": 240,
+            "inWindow": 240,
+            "maxLagUs": 5326,
+            "p50Us": 500,
+            "p95Us": 1982
+          }
+        },
+        "peak": {
+          "http": {
+            "count": 6000,
+            "inWindow": 6000,
+            "maxLagUs": 2797,
+            "p50Us": 3183,
+            "p95Us": 3711
+          },
+          "ws": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 2576,
+            "p50Us": 117,
+            "p95Us": 263
+          }
+        },
+        "reopen": {
+          "http": {
+            "count": 50,
+            "inWindow": 50,
+            "maxLagUs": 6,
+            "p50Us": 7184,
+            "p95Us": 11259
+          }
+        },
+        "warm": {
+          "http": {
+            "count": 600,
+            "inWindow": 600,
+            "maxLagUs": 6714,
+            "p50Us": 10479,
+            "p95Us": 16080
+          },
+          "ws": {
+            "count": 60,
+            "inWindow": 60,
+            "maxLagUs": 5743,
+            "p50Us": 661,
+            "p95Us": 2755
+          }
+        }
+      },
+      "samples": 329,
+      "skipped": 0,
+      "startupMs": 1591.961
+    }
+  },
+  "profile": "full",
+  "writes": {
+    "common-1": {
+      "busy": {
+        "aCompleted": 1083,
+        "advisory": 102,
+        "advisoryPct": 26.356589147286822,
+        "count": 100,
+        "p50Us": 4239,
+        "p95Us": 6019,
+        "probes": 387
+      },
+      "deltaP95Us": 841,
+      "idle": {
+        "aCompleted": 0,
+        "advisory": 0,
+        "advisoryPct": 0.0,
+        "count": 100,
+        "p50Us": 4274,
+        "p95Us": 5178,
+        "probes": 381
+      }
+    },
+    "common-2": {
+      "busy": {
+        "aCompleted": 1117,
+        "advisory": 103,
+        "advisoryPct": 26.963350785340314,
+        "count": 100,
+        "p50Us": 4157,
+        "p95Us": 5591,
+        "probes": 382
+      },
+      "deltaP95Us": 934,
+      "idle": {
+        "aCompleted": 0,
+        "advisory": 0,
+        "advisoryPct": 0.0,
+        "count": 100,
+        "p50Us": 3990,
+        "p95Us": 4657,
+        "probes": 368
+      }
+    },
+    "split-1": {
+      "busy": {
+        "aCompleted": 1207,
+        "advisory": 0,
+        "advisoryPct": 0.0,
+        "count": 100,
+        "p50Us": 3094,
+        "p95Us": 4197,
+        "probes": 300
+      },
+      "deltaP95Us": -1424,
+      "idle": {
+        "aCompleted": 0,
+        "advisory": 0,
+        "advisoryPct": 0.0,
+        "count": 100,
+        "p50Us": 4302,
+        "p95Us": 5621,
+        "probes": 376
+      }
+    },
+    "split-2": {
+      "busy": {
+        "aCompleted": 1223,
+        "advisory": 0,
+        "advisoryPct": 0.0,
+        "count": 100,
+        "p50Us": 3053,
+        "p95Us": 4273,
+        "probes": 296
+      },
+      "deltaP95Us": -1008,
+      "idle": {
+        "aCompleted": 0,
+        "advisory": 0,
+        "advisoryPct": 0.0,
+        "count": 100,
+        "p50Us": 3968,
+        "p95Us": 5281,
+        "probes": 368
+      }
+    }
+  }
+}

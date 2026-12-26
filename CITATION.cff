@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this project and include the revision and dataset used."
+title: "zveno-research: Site isolation and database connection management in Zveno"
+authors:
+  - family-names: Boyarkin
+    given-names: Stepan
+license:
+  - MIT
+  - CC-BY-4.0
